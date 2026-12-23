@@ -28,7 +28,18 @@ System.out.println("enter base of your triangle");
 	double side= sc.nextDouble();
 	double arsq=square(side);
 	System.out.println("area of your square is :"+arsq);
-
+	System.out.println("enter side of a sqare");
+	int a= sc.nextInt();
+	double psquare= psquare(a);
+	System.out.println("perimeter of squarr is:"+ psquare);
+	System.out.println("enter the principle amount");
+	double p= sc.nextDouble();
+	System.out.println("enter the intrest");
+	double i= sc.nextDouble();
+	System.out.println("enter the time to pay the money");
+    double t= sc.nextDouble();
+double ptr=intrest(p,i,t);
+System.out.println("simple intrest is:"+ ptr);
 	}
 double circle(double r) {
 	return Math.PI* r* r;
@@ -42,4 +53,11 @@ double rectangle(double a, double b) {
 double square(double a) {
 	return a*a;
 }
+float psquare(int a) {
+	return 4*a;
+}
+double intrest (double a, double b, double c) {
+	return (a*b*c)/100;
+}
+
 }

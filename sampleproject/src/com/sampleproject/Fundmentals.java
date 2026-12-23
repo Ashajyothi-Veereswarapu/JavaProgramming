@@ -3,7 +3,7 @@ import java.math.BigInteger;
 import java.math.BigDecimal;
 
 public class Fundmentals {
-
+	String name;
 	public static void main(String[] args) {
 	String s1= "java";
 	String s2="programming";
@@ -58,6 +58,10 @@ BigDecimal t6= new BigDecimal("300.00");
 System.out.println(t6);
 BigDecimal t7= new BigDecimal("600.00");
 System.out.println(t6.divide( new BigDecimal("2")));
+ Fundmentals f1= new Fundmentals();
+f1.name="python";
+System.out.println(f1.name);
+
 
 
 

@@ -1,5 +1,4 @@
 package com.sampleproject;
-
 public class BankAccount {
 	static int account_number;
 	String holder_name;
@@ -10,7 +9,7 @@ public class BankAccount {
 		account_number=12345;
 		BankAccount t= new BankAccount();
 	t.holder_name="asha";
-		t.mobilenumber=9912069184L;
+		t.mobilenumber=9912069084L;
 		t.IFSC_Code="abc12345";
 		t.Balance=30000.0F;
 		t.printing();
@@ -21,7 +20,6 @@ public class BankAccount {
 	t1.IFSC_Code="abc3645364";
 	t1.Balance=400.00F;
 	t1.printing();
-
 	}
 	void printing() {
 		System.out.println(account_number);
@@ -30,7 +28,5 @@ public class BankAccount {
 	}
 	public static void main(String[] args) {
 		 details();
-
 	}
-
 }
